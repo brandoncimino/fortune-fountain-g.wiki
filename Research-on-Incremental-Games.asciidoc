@@ -1,9 +1,10 @@
-Incremental Game Research
+== Incremental Game Research
 
 An attempt to document key mechanics of popular incremental games, as well as personal pros and cons of mechanics and execution
 
-Antimatter Dimensions
+=== Antimatter Dimensions
 Polynomial Incremental Game with unboxing elements and Multi-Layer prestige system
+
 https://ivark.github.io/
 
 Synopsis: 1st Generator produces currency, further generators produce earlier generators, creating a polynomial curve(?) in currency. Prestige currency used to speed up/automate process, with several layers (ie, gaining enough prestige currency allows you to meta-prestige, resetting all progress and earning a meta-prestige currency)
@@ -17,8 +18,9 @@ Long intro before automation is possible
 New elements “unboxing” is very slow (days)
 
 
-Space Company
+=== Space Company
 Multiple Currency with slight unboxing elements
+
 https://sparticle999.github.io/SpaceCompany/
 
 Synopsis: Balance the production of Metal, Wood, and Gems to purchase buildings, increasing production of Science and Fuel to unlock more resources to manage.
@@ -32,8 +34,9 @@ Combined with no cap on research, means that overnight you will unlock several m
 Note: Have not experienced all of the game, have only prestigated once, have not been able to look into next tier of mechanics in “Interstellar” after ~1 week of play
 
 
-Realm Grinder
+=== Realm Grinder
 Single-Currency “Strategy” Incremental game with Multi-Layer Prestige System
+
 https://www.kongregate.com/games/divinegames/realm-grinder
 
 Synopsis: Cookie-Clicker-esque, but aligning with factions to gain specific benefits. “Spells” as a replacement for clicking as active play. Later on, enable specific number of upgrades from 7 different trees to maximize synergy.
