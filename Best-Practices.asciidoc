@@ -20,4 +20,6 @@ NOTE: The "special" treatment of folders named `Editor` is overridden by the use
 
 - Because the `Editor` folder is special, we should "default" to `Runtime`
 
+WARNING: Unity can execute tests in either the `Editor` or `Play Mode`. It _feels_ wrong to execute tests that don't require `Play Mode` - such as the `SaveData.cs` unit tests - in `Play Mode`, but unless it is particularly slow, we should continue that way for now.
+
 |===
