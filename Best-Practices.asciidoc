@@ -22,4 +22,26 @@ NOTE: The "special" treatment of folders named `Editor` is overridden by the use
 
 WARNING: Unity can execute tests in either the `Editor` or `Play Mode`. It _feels_ wrong to execute tests that don't require `Play Mode` - such as the `SaveData.cs` unit tests - in `Play Mode`, but unless it is particularly slow, we should continue that way for now.
 
+
+
+|Capitalization
+
+|Unity-style > `.NET` style > `Java` style > personal preference
+
+|https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/names-of-namespaces
+
+
+
+|`X.Tests.Runtime` vs. `X.Runtime.Tests`
+
+|- Folder structure: `X/Tests/Runtime`
+- Namespace: `X/Runtime/Tests`
+
+|- For one "feature" `X`, there are 2 "axes" of code organization:
+** `Runtime` vs. `Editor`
+** Production vs. Test
+- This results in 4 combinations, each of which need their own directory & namespace
+- As a general rule, namespaces should match their folder path (i.e. if the path is `Yolo/Swag`, the namespace should be `Yolo.Swag`, not `Swag` or `Butts.Yolo.Swag`)
+- *HOWEVER*, in https://docs.unity3d.com/Manual/cus-layout.html[Package Layout], Unity contradicts this rule, having the folders prefer to separate by Production vs. Test first, but the `.asmdef` files separate by `Editor` vs. `Runtime` first.
+- Extrapolating the rule from https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/names-of-namespaces[Names of Namespaces], when Unity's conventions deviate from standard `.NET` conventions, we are prioritizing Unity's conventions.
 |===
