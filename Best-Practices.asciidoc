@@ -57,7 +57,7 @@ WARNING: Unity can execute tests in either the `Editor` or `Play Mode`. It _feel
 
 |- If you understand `static` and you understand `readonly`, you understand `static readonly`.
 - A `const` can't include string interpolation (i.e. `$"{email}@{domain}.{tld}"`), only concatenation.
-- A `const` can't convert data types, even implicitly - i.e. a `const string` must be built out of additional `const string`s, and not, say, numbers.
+- A `const` can't convert data types, even implicitly - i.e. a `const string` must be built out of additional `const string` variables, and not, say, numbers.
 - https://www.stum.de/2009/01/14/const-strings-a-very-convenient-way-to-shoot-yourself-in-the-foot/[Passing `const` values between assemblies can cause problems.] This may or may not affect Unity `.asmdef` assemblies, but better safe than sorry.
 - There are subtle differences in performance between the two that _might_ matter for game development, but are most likely negligible.
 - `static readonly` is a commonly used pattern - see https://docs.microsoft.com/en-us/dotnet/api/system.string.empty[string.Empty]
