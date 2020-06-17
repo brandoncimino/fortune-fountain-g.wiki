@@ -31,7 +31,10 @@ WARNING: Unity can execute tests in either the `Editor` or `Play Mode`. It _feel
 
 |Capitalization
 
-|Unity-style > `.NET` style > `Java` style > personal preference
+|1. Unity-style 
+2. `.NET` style 
+3. `Java` style 
+4. Personal preference
 
 |https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/names-of-namespaces
 
