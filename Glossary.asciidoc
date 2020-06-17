@@ -1,14 +1,18 @@
 |===
 |Term |Definition |Details
 
-|link:valuables[Valuable]
-|A *type* of item that can be purchased, grabbed, thrown, etc. - i.e. *Penny*.
-|
+|link:Valuable[]
+|A *type* of item that can be purchased, grabbed, thrown, etc.
+|"Penny" is a link:Valuable[]
 
-|link:throwables[Throwable]
-|An *instance* of a link:valuable[] that is *in the player's hand* and can be thrown into the well.
-|
+|link:Throwable
+|An *instance* of a linke:valuable[] that is *in the player's hand* and can be thrown into the well.
+|If a player is holding 2 *Pennies*, "*Penny*" is a link:valuable[] while each *individual Penny instance* is a link:throwable[]
 
 |Hand
-|The link:throwables[]
+|The link:throwable[throwables] that the player has *grabbed*.
+|
+
+|Grab
+|When a link:throwable[] instance of a link:valuable[] is generated.
 |
