@@ -11,9 +11,12 @@
 |- Unity's official documentation likes to constantly define everything - code, assets, tests, etc. - as either `Editor` or `Runtime`:
 ** https://docs.unity3d.com/Manual/cus-layout.html[Package layout]
 ** https://docs.unity3d.com/Manual/cus-asmdef.html[Assembly definition and packages]
-- "Runtime scripts" are often described as "scripts extending `MonoBehaviour` (e.g. http://answers.unity.com/answers/689112/view.html)
+- "Runtime scripts" are often described as "scripts extending `MonoBehaviour`"
+ (e.g. http://answers.unity.com/answers/689112/view.html)
 - This is also supported by Unity emitting a warning for any script that doesn't contain a `MonoBehavior`, stating `No MonoBehaviour scripts in the file, or their names do not match the file name.`
-- In practice, there is an extremely important third category - `Utilities` or `Libraries`, which don't know _*or care*_ where they will be called (be that by an `Editor` script or a `Runtime` script), and do not extend `MonoBehavior` (though they *_may_* import `UnityEngine` or `UnityEditor`!)
+- In practice, there is an extremely important third category - "`Utilities`" or "`Libraries`".
+** These would be classes containing `static` utility methods.
+** In Unity, these methods don't know *_or care_* where they will be called (be that by an `Editor` script or a `Runtime` script), and do not extend `MonoBehavior` (though they *_may_* import `UnityEngine` or `UnityEditor`!)
 - The `Editor` folder is *special* (see https://docs.unity3d.com/Manual/SpecialFolders.html[Special Folders])
 
 NOTE: Though often referred to as "*the* `Editor` folder", "special" treatment is actually given to *any* folder named `Editor` located within `Assets/`, regardless of location in the hierarchy. 
