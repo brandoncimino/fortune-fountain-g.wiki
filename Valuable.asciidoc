@@ -26,6 +26,8 @@ Should never need to be instantiated outside of {ValuableDatabase}.
 |{ValuableDatabase}
 |Maps each {ValuableType} to an instance of {ValuableModel}.
 
+|===
+
 == Game Design
 
 === Fortune Fountain Classic
