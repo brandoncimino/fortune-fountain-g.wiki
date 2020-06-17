@@ -2,5 +2,13 @@
 |Term |Definition |Details
 
 |link:valuables[Valuable]
+|A *type* of item that can be purchased, grabbed, thrown, etc. - i.e. *Penny*.
 |
+
+|link:throwables[Throwable]
+|An *instance* of a link:valuable[] that is *in the player's hand* and can be thrown into the well.
+|
+
+|Hand
+|The link:throwables[]
 |
