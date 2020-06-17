@@ -1,0 +1,27 @@
+:ValuableType: https://github.com/brandoncimino/fortune-fountain-g/blob/master/Assets/Scripts/Runtime/Valuables/ValuableType.cs[ValuableType.cs]
+
+:ValuableModel: https://github.com/brandoncimino/fortune-fountain-g/blob/master/Assets/Scripts/Runtime/Valuables/ValuableModel.cs[ValuableModel.cs]
+
+:ValuableDatabase]: https://github.com/brandoncimino/fortune-fountain-g/blob/master/Assets/Scripts/Runtime/Valuables/ValuableDatabase.cs[ValuableDatabase.cs]
+
+`Valuables` are items that can be thrown into the `well` in exchange for `karma`.
+
+== Technical Design
+
+The types of valuables are enumerated in {ValuableType}.
+
+In a (probably poor and definitely misguided) attempt to mimic Java-style enums, {ValuableType} is combined with {ValuableModel} and {ValuableDatabase}:
+
+[cols=2,a,a]
+|===
+|{ValuableType}
+|Enumerates the different types of valuables. Should be used as parameters and variable type whenever possible, as it is strict, consistent, and easy to refactor.
+
+Corresponds to the https://www.tutorialspoint.com/java/lang/enum_name.htm[Java.lang.Enum.name()] method.
+
+|{ValuableModel}
+|Contains all of the "extra stuff" that a Java-style enum would have beyond just {ValuableType}.
+Should never need to be instantiated outside of {ValuableDatabase}.
+
+|{ValuableDatabase}
+|Maps each {ValuableType} to an instance of {ValuableModel}.
