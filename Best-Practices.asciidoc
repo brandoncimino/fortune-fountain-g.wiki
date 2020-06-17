@@ -11,7 +11,7 @@
 |- Unity's official documentation likes to constantly define everything - code, assets, tests, etc. - as either `Editor` or `Runtime`:
 ** https://docs.unity3d.com/Manual/cus-layout.html[Package layout]
 ** https://docs.unity3d.com/Manual/cus-asmdef.html[Assembly definition and packages]
-- "Runtime scripts" are often described as "scripts extending `MonoBehaviour`"
+- "Runtime scripts" are often described as "scripts extending `MonoBehaviour` "
  (e.g. http://answers.unity.com/answers/689112/view.html)
 - This is also supported by Unity emitting a warning for any script that doesn't contain a `MonoBehavior`, stating `No MonoBehaviour scripts in the file, or their names do not match the file name.`
 - In practice, there is an extremely important third category - "`Utilities`" or "`Libraries`".
