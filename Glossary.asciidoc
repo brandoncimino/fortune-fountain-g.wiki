@@ -3,10 +3,11 @@
 
 |link:Valuable[]
 |A *type* of item that can be purchased, grabbed, thrown, etc.
-|"Penny" is a link:Valuable[]
+|- Equivalent to a Grandma in Cookie Clicker, etc."Penny" is a link:Valuable[]
+- Can be any viable link:https://en.wikipedia.org/wiki/Store_of_value[store of value], such as link:https://en.wikipedia.org/wiki/Currency[currencies] like *Pennies* or link:https://en.wikipedia.org/wiki/Commodity[commodities] like *Gold*.
 
 |link:Throwable[]
-|An *instance* of a linke:valuable[] that is *in the player's hand* and can be thrown into the well.
+|An *instance* of a link:valuable[] that is *in the player's hand* and can be *thrown* into the *well*.
 |If a player is holding 2 *Pennies*, "*Penny*" is a link:valuable[] while each *individual Penny instance* is a link:throwable[]
 
 |Hand
