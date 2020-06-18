@@ -21,3 +21,26 @@
 |Throw
 |When all link:throwable[throwables] are removed from the player's *hand* and *Karma* is added to the player's *wallet*.
 |
+
+|Valuable Tier
+|The rank of the valuable relative to other valuables in terms of base price, value, unlock order, etc.
+|- This should correspond *exactly* to the ordinal value of the valuable in the {ValuableType} enum.
+
+|Throwable Magnitude
+|Measures the number of *actual throwables* that a given *throwable GameObject* represents.
+
+Also determines what model, name, etc. is used for the *throwable GameObject*.
+|- Magnitudes begin at 0, which equals 1 *Actual Throwable*.
+- For the valuable "Coin", Magnitude 1 is "Penny", 2 is "Nickel", etc.
+
+|Magnitude Size
+|The number of *throwable GameObjects* used per *Magnitude*.
+|Fortune Fountain Classic used a Magnitude Size of 5
+
+|Actual Throwables
+|An actual number of link:throwable[throwables], regardless of how they are represented by *throwable GameObjects*.
+|- `ActualThrowables = MagnitudeSize^Magnitude`
+
+|Throwable GameObject
+|An actual GameObject used to visually represent some number of link:throwable[throwables] in the player's hand.
+|
