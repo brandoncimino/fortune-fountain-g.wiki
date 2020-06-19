@@ -67,7 +67,7 @@ Also determines what model, name, etc. is used for the *throwable GameObject*.
 
 |Special Shop
 |Where players buy *special upgrades*.
-|
+|- https://docs.google.com/spreadsheets/d/1e2vUg4X6HsNecqQ67JpyQ7rKmyUjZdG4iK2UPDo9vYI/edit?usp=sharing[Fortune Fountain Classic's Special Shop spreadsheet]
 
 |Special Upgrade
 |Arbitrary upgrades that the player purchases from the *Special Shop*.
