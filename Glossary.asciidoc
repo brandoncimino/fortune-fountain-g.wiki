@@ -12,6 +12,10 @@
 |The sequel to Fortune Fountain Classic.
 |Previously referred to as "Fortune Fountain HD".
 
+|Karma
+|The currency exchanged for by wishing wells.
+|The FFC font character for Karma was a celtic knot (simpler than this one): image:https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/EndlessKnot03d.png/140px-EndlessKnot03d.png[]
+
 |link:Valuable[]
 |A *type* of item that can be purchased, grabbed, thrown, etc.
 |- Equivalent to a Grandma in Cookie Clicker, etc.
