@@ -58,13 +58,39 @@ Valuables have *tier*, while throwables have a *magnitude*.
 
 1. Coin
     a. Penny
-    b. Nickel
-    c. Dime
-    d. Quarter
-    e. Dollar
-    f. Piece of Eight
-    g. Doubloon
+    b. Dollar
+    c. Piece of Eight
+    d. Doubloon
 2. Metal
-    a. 
+    a. Silver
+    b. Gold
+    c. Platinum
+    d. Uranium
 3. Gem
-4.
+    a. Glass
+    b. Garnet
+    c. Salt
+    d. Painite
+4. Fiduciary
+    a. Gift Card
+    c. Bond
+    d. 
+5. https://en.wikipedia.org/wiki/Scrip[Scrip]
+    a. IOU
+    b. Arcade Token
+    c. Bottle Cap
+    d. Gasoline
+6. Collectible
+    a. Stuffed Animal
+    b. Trading Card
+    c. Painting
+    d. Sculpture
+7. Livestock
+    a. Rabbit
+    b. Chicken
+    c. Cow
+    d. Camel
+8. Speculative
+    a. South Sea Lottery Ticket
+    b. Stock
+    d. Cryptocurrency
