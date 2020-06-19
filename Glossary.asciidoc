@@ -24,6 +24,21 @@
 - Can be any viable link:https://en.wikipedia.org/wiki/Store_of_value[store of value], such as link:https://en.wikipedia.org/wiki/Currency[currencies] like *Coins* or link:https://en.wikipedia.org/wiki/Commodity[commodities] like *Metals*.
 - _(New to FFG)_ Valuables are a *_type_ of real-world object*, as opposed to *_specific_ real-world objects* as they were in *Fortune Fountain Classic* - e.g. "Coin" in FFG instead of "Penny" in FFC.
 
+|Immutable Value
+|The value of a link:valuable[] with *no modifiers* applied, which will *never change during the course of play*.
+|
+
+|Base Value
+|The value of a link:valuable[] once *additive value upgrades* have been applied to the *immutable value*, but before *multiplicative value upgrades*.
+|
+
+|Multiplied Value
+|The value of a link:valuable[] once *multiplicative value upgrades* have been applied to the *base value*.
+
+|Actual Value
+|The value of a link:valuable[] that the player will *actual receieve* - i.e. once *all* modifiers have been applied.
+|Should generally be equal to the *multiplied value*.
+
 |link:Throwable[]
 |An *instance* of a link:valuable[] that is *in the player's hand* and can be *thrown* into the *well*.
 |If a player is *visually* holding 5 *Pennies* and 1 *Dollar*, "*Penny*" and "*Dollar*" are *magnitudes* of the *Coin* link:valuable[], while they player is holding 6 *actual Coin link:throwable[throwables]*
@@ -69,7 +84,16 @@ Also determines what model, name, etc. is used for the *throwable GameObject*.
 
 |Basic Upgrade
 |Upgrades for *rate* and *value* which can be purchased repeatedly, scale in price, and are available for *all* valuable types.
-|
+|*Basic Rate Upgrades*:
+
+- Worth *1 valuable/second* each.
+- In *Fortune Fountain Classic*, players were limited to *10 basic rate upgrades* per *valuable* - though this restriction may be removed in *Fortune Fountain G* (undetermined as of 6/19/2020).
+- Generally cost *considerably more* than *value upgrades*. 
+
+*Basic Value Upgrades*:
+
+- Increases the *base value* of the *valuable* by the *immutable value*.
+- Generally cost *considerably less* than *rate upgrades*.
 
 |Special Shop
 |Where players buy *special upgrades*.
@@ -82,3 +106,7 @@ Also determines what model, name, etc. is used for the *throwable GameObject*.
 - Have 2 pre-requisites before they can be purchased:
 1. A pre-requisite before they will *_appear_* in the *Special Shop*, which is *hidden* from the player.
 2. _(New to FFG)_ Have an *additional* pre-requisite before they *_can be purchased_* in the *Special Shop*, which is *visible* to the player (once pre-req 1 has been satisfied)
+
+|Valuable Rate
+|The rate at which a given *valuable* is generated.
+|
