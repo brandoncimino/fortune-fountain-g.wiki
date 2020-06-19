@@ -2,10 +2,21 @@
 |===
 |Term |Definition |Details
 
+|Fortune Fountain Classic
+|The original Fortune Fountain game.
+|- See http://brandoncimino.com/#/fortune-fountain/
+- Released on Google Play exclusively
+- No longer available due to lapses in terms of condidions / privacy policy / eula / etc. stuff
+
+|Fortune Fountain G
+|The sequel to Fortune Fountain Classic.
+|
+
 |link:Valuable[]
 |A *type* of item that can be purchased, grabbed, thrown, etc.
-|- Equivalent to a Grandma in Cookie Clicker, etc."Penny" is a link:Valuable[]
+|- Equivalent to a Grandma in Cookie Clicker, etc.
 - Can be any viable link:https://en.wikipedia.org/wiki/Store_of_value[store of value], such as link:https://en.wikipedia.org/wiki/Currency[currencies] like *Coins* or link:https://en.wikipedia.org/wiki/Commodity[commodities] like *Metals*.
+- _(New to FFG)_ Valuables are a *_type_ of real-world object*, as opposed to *_specific_ real-world objects* as they were in *Fortune Fountain Classic* - e.g. "Coin" in FFG instead of "Penny" in FFC.
 
 |link:Throwable[]
 |An *instance* of a link:valuable[] that is *in the player's hand* and can be *thrown* into the *well*.
