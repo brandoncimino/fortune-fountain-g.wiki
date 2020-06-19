@@ -1,3 +1,4 @@
+[cols="a,a,a"]
 |===
 |Term |Definition |Details
 
@@ -59,10 +60,8 @@ Also determines what model, name, etc. is used for the *throwable GameObject*.
 
 |Special Upgrade
 |Arbitrary upgrades that the player purchases from the *Special Shop*.
-|Can grant bonuses to valuables, such as bonus generation or karma value multipliers, or arbitrary bonuses such as unlocking new features.
-
-Also includes upgrades for universal bonuses, such as AFK generation.
-
-Have 2 pre-requisites before they can be purchased:
+|- Can grant bonuses to valuables, such as bonus generation or karma value multipliers, or arbitrary bonuses such as unlocking new features.
+- Also includes upgrades for universal bonuses, such as AFK generation.
+- Have 2 pre-requisites before they can be purchased:
 1. A pre-requisite before they will *_appear_* in the *Special Shop*, which is *hidden* from the player.
 2. _(New to FFG)_ Have an *additional* pre-requisite before they *_can be purchased_* in the *Special Shop*, which is *visible* to the player (once pre-req 1 has been satisfied)
