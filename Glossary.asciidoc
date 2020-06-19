@@ -1,3 +1,5 @@
+:ValuableType: https://github.com/brandoncimino/fortune-fountain-g/blob/master/Assets/Scripts/Runtime/Valuables/ValuableType.cs[ValuableType.cs]
+
 [cols="a,a,a"]
 |===
 |Term |Definition |Details
