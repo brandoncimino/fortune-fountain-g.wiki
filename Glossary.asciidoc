@@ -24,7 +24,7 @@
 
 |link:Throwable[]
 |An *instance* of a link:valuable[] that is *in the player's hand* and can be *thrown* into the *well*.
-|If a player is holding 2 *Pennies*, "*Penny*" is a link:valuable[] while each *individual Penny instance* is a link:throwable[]
+|If a player is *visually* holding 5 *Pennies* and 1 *Dollar*, "*Penny*" and "*Dollar*" are *magnitudes* of the *Coin* link:valuable[], while they player is holding 6 *actual Coin link:throwable[throwables]*
 
 |Hand
 |The link:throwable[throwables] that the player has *grabbed*.
