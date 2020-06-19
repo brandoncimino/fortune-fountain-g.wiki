@@ -10,7 +10,7 @@
 
 |Fortune Fountain G
 |The sequel to Fortune Fountain Classic.
-|
+|Previously referred to as "Fortune Fountain HD".
 
 |link:Valuable[]
 |A *type* of item that can be purchased, grabbed, thrown, etc.
